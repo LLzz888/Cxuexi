@@ -1,0 +1,14 @@
+/Users/l/Desktop/Class/C/bin/Debug/net10.0/C
+/Users/l/Desktop/Class/C/bin/Debug/net10.0/C.deps.json
+/Users/l/Desktop/Class/C/bin/Debug/net10.0/C.runtimeconfig.json
+/Users/l/Desktop/Class/C/bin/Debug/net10.0/C.dll
+/Users/l/Desktop/Class/C/bin/Debug/net10.0/C.pdb
+/Users/l/Desktop/Class/C/obj/Debug/net10.0/C.GeneratedMSBuildEditorConfig.editorconfig
+/Users/l/Desktop/Class/C/obj/Debug/net10.0/C.AssemblyInfoInputs.cache
+/Users/l/Desktop/Class/C/obj/Debug/net10.0/C.AssemblyInfo.cs
+/Users/l/Desktop/Class/C/obj/Debug/net10.0/C.csproj.CoreCompileInputs.cache
+/Users/l/Desktop/Class/C/obj/Debug/net10.0/C.dll
+/Users/l/Desktop/Class/C/obj/Debug/net10.0/refint/C.dll
+/Users/l/Desktop/Class/C/obj/Debug/net10.0/C.pdb
+/Users/l/Desktop/Class/C/obj/Debug/net10.0/C.genruntimeconfig.cache
+/Users/l/Desktop/Class/C/obj/Debug/net10.0/ref/C.dll
